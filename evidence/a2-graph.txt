@@ -1,0 +1,8 @@
+* 9b99cb2 Update college fest footer
+| * 0ae110f Add fest sponsors page
+|/  
+| * 9ff4aae Add fest registration page
+|/  
+* 5f3d431 Add day two fest events
+* ccd5696 Add college fest schedule
+* 04b7a1b Create base college fest website
