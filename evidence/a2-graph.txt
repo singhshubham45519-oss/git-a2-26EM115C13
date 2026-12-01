@@ -1,7 +1,21 @@
-* 9b99cb2 Update college fest footer
+* 13f186f Add dark theme experiment
+*   3493e36 Merge registration feature
+|\  
 | * 0ae110f Add fest sponsors page
-|/  
-| * 9ff4aae Add fest registration page
+* |   8d61b66 Merge registration feature
+|\ \  
+| * | 9ff4aae Add fest registration page
+| |/  
+| | *   884b588 On main: Backup untracked HTML files
+| |/|\  
+|/| | | 
+| | | * 278a619 untracked files on main: ca5188e Add Git branching graph evidence
+| | * 07211e5 index on main: ca5188e Add Git branching graph evidence
+| |/  
+|/|   
+* | ca5188e Add Git branching graph evidence
+* | 8a0c4c8 Add assignment scenario answers
+* | 9b99cb2 Update college fest footer
 |/  
 * 5f3d431 Add day two fest events
 * ccd5696 Add college fest schedule
